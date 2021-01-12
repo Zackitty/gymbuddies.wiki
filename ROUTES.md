@@ -23,18 +23,22 @@
 | /exercises               | GET    | List all exercises                    |
 |                          | POST   | Create a new exercise                 |
 | /exercises/:id           | GET    | Show an exercise                      |
-| /gai               | GET    | Get all the comments in chat          |
-|                          | POST   | Post comment in the chat              |
-| /comments/:id            | GET    | Get specific comment in chat          |
-|                          | DELETE | Delete a comment in the chat          |
+| /gains/:id               | GET    | Get user's total gains                |
+| /losses/:id              | GET    | Get user's total losses               |
+
 
 ## Front End Routes
 
 | Route                         | Description                                                                                             |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------- |
-| /                             | Home page, Video Player and Chat Box.                                                                   |
-| /forums                       | Forum of threads for discussion                                                                         |
+| /                             | Home Menu                                                                                               |
+| /lifts                        | List of Lifts to choose                                                                                 |
+| /lifts:liftid                 | Add stats of your lift to your profile                                                                  |
+| /lifts/new                    | Adding a new lift                                                                                       |
+| /exercises                    | List of Lifts to choose                                                                                 |
+| /exercises/:exerciseid        | Add stats of your exercise to your profile                                                              |
+| /exercises/new                | Adding a new exercise                                                                                   |
 | /u/me                         | Current User's Page With Avatar and any information they'd like to share                                |
 | /u/:userid/edit               | User profile edit page                                                                                  |
-| /thread/:id                   | A thread in the forum for discussion                                                                    |
-| /thread/:id/post/:id          | The card for a specific post in the thread                                                              |
+| /u/:userid                    | User's profile and stats.                                                                               |
+| /search                       | search for users with similar stats as you                                                              |
